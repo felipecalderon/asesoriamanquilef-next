@@ -1,26 +1,82 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f1eef8;
+  --foreground: #1a1721;
+  --primary: #4e2f7e;
+  --primary-foreground: #f6f2ed;
+  --secondary: #7b55c4;
+  --accent: #b474e2;
+  --accent-foreground: #1a1721;
+  --muted: #5f5867;
+  --surface: #ffffff;
+  --border: #d8d2e6;
+  --ring: #4e2f7e;
+  --highlight: #ebe4f6;
+  --highlight-strong: #d6c7ee;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-highlight: var(--highlight);
+  --color-highlight-strong: var(--highlight-strong);
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-display);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+:root[data-theme="forest"] {
+  --background: #f0edf7;
+  --foreground: #191720;
+  --primary: #4b2d7a;
+  --primary-foreground: #f3f1ec;
+  --secondary: #7651bd;
+  --accent: #b372e1;
+  --accent-foreground: #191720;
+  --muted: #5c5663;
+  --surface: #ffffff;
+  --border: #d6d0e4;
+  --ring: #4b2d7a;
+  --highlight: #ebe4f6;
+  --highlight-strong: #d2c4ed;
+}
+
+:root[data-theme="ember"] {
+  --background: #f2eef8;
+  --foreground: #1b1822;
+  --primary: #523186;
+  --primary-foreground: #f8f0eb;
+  --secondary: #7f57c6;
+  --accent: #b97be5;
+  --accent-foreground: #1b1822;
+  --muted: #605a69;
+  --surface: #ffffff;
+  --border: #dad3e7;
+  --ring: #523186;
+  --highlight: #eee6f7;
+  --highlight-strong: #d8c9f0;
 }
